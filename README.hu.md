@@ -68,7 +68,7 @@ A program az előfizetésedhez ajánl egy méretet. A kis csapat ugyanazt tudja,
 
 ### 6. Mondd meg, mi kell még
 
-![Kiegészítők: kezdő mód, rövid válaszok, Claude app, frontend, backend, biztonsági ellenőr, dokumentáció, kódtérkép, asztali ikon](images/hu/extras.png)
+![Kiegészítők: kezdő mód, rövid válaszok, Claude app, frontend, backend, biztonsági ellenőr, dokumentáció, kódtérkép](images/hu/extras.png)
 
 Ha most ismerkedsz ezzel, pipáld be a **Kezdő vagyok** sort: a csapatvezető így szakszavak nélkül beszél, egyszerre egy dolgot kérdez, és elmondja, hogyan próbálhatod ki, ami elkészült.
 
@@ -77,7 +77,7 @@ Ha most ismerkedsz ezzel, pipáld be a **Kezdő vagyok** sort: a csapatvezető �
 - **Biztonsági ellenőr:** átnézi a kockázatos módosításokat, például a belépést, a jogosultságokat és a beírt adatok kezelését. Csak akkor fut, amikor kell.
 - **A kód térképe:** a csapat gyorsabban eligazodik a projektedben, te pedig csillagrendszerként nézheted a kódot, lásd [lent](#a-kódod-térképe).
 
-Külön pipával a csapatvezetőt a Claude appból is eléred, lásd [lent](#a-claude-appból-is).
+A **Claude app** alapból be van pipálva: a csapatvezetőt a telefonodról is eléred, lásd [lent](#a-claude-appból-is).
 
 ### 7. Telepítés és indítás
 
@@ -128,7 +128,7 @@ Nyisd meg az exét, és nyomd meg a projekted mellett a **Megnyitás** gombot. B
 - **Mentések:** elmented a projektet, vagy visszaállsz egy korábbi állapotra, lásd [lent](#valami-elromlott-állj-vissza).
 - **Kiegészítők:** a Claude app, a kód térképe és a csapattal együtt nyíló programok (a szerkesztőd vagy bármi más). Itt vannak a **részletes beállítások** is.
 
-Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. Az asztali ikon közvetlenül a csapatot indítja.
+Ha leállítod a csapatot, a munka megmarad, legközelebb onnan folytatjátok. A program kezdőlapján minden projekted ott van, és egy kattintással indul.
 
 Ha sötétebben szereted, bal oldalt lent nyomd meg a **Sötét felület** gombot.
 

@@ -68,7 +68,7 @@ The program suggests a size that fits your plan. A small team can do the same as
 
 ### 6. Say what else you need
 
-![The page of the extras: beginner mode, short answers, Claude app, frontend, backend, security reviewer, documentation, code map, desktop icon](images/en/extras.png)
+![The page of the extras: beginner mode, short answers, Claude app, frontend, backend, security reviewer, documentation, code map](images/en/extras.png)
 
 Tick **I am a beginner** if you are new to this: the lead then talks without technical words, asks one thing at a time, and tells you how to try what is finished.
 
@@ -77,7 +77,7 @@ Tick **I am a beginner** if you are new to this: the lead then talks without tec
 - **Security reviewer:** looks through the risky changes, for example sign-in, permissions and input. Runs only when it is needed.
 - **The map of the code:** the team finds its way around your project faster, and you can watch the code as a galaxy, see [below](#the-map-of-your-code).
 
-There is also a tick for reaching the lead from the Claude app, see [below](#from-the-claude-app-too).
+**Claude app** is ticked from the start: you reach the lead from your phone too, see [below](#from-the-claude-app-too).
 
 ### 7. Install and start
 
@@ -128,7 +128,7 @@ Open the exe and press **Open** beside your project. On the left you find its fo
 - **Saved states:** save the project or go back to an earlier state, see [below](#something-broke-go-back).
 - **Extras:** the Claude app, the map of the code, and the programs that open together with the team (your editor or any other). The **detailed settings** are here too.
 
-The work is kept when you stop the team, and you go on from there next time. The icon on your desktop starts the team directly.
+The work is kept when you stop the team, and you go on from there next time. The start page of the program lists all your projects and starts each of them with one click.
 
 If you like it darker, press **Dark look** at the bottom left.
 
