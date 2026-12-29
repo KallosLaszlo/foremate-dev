@@ -97,6 +97,26 @@ Write as you would to a person. Some first sentences:
 - "I have an idea but do not know how to start. Ask me, and suggest a simple first version."
 - "Look through the project and tell me in short how it is built, what is finished and what is missing."
 
+### Show it in a video
+
+Some things are easier to show than to describe. Record them (Windows: **Win+Alt+R**), then press *Extras → Pictures from a video → Choose a video* on the page of your project, or write the path of the file to the lead: "Somewhere in this video the list goes blank: when does it begin, and why?"
+
+The lead looks at a few sheets of small pictures from the whole video first, and goes closer only where something happens, down to every second. That way an hour of video costs few tokens. The pictures are made by Windows itself, nothing has to be installed; videos in HEVC, AV1 or VP9 need a video extension from the Microsoft Store. The program does not download from YouTube, because its terms do not allow that; your own videos can be downloaded in YouTube Studio.
+
+### A second opinion
+
+For a large new topic the lead can write a finished question for another AI (Gemini, ChatGPT or whatever you use). You paste it there and bring the answer back; the lead checks it and tells you what it takes over. It asks you once whether you want this.
+
+### Things only you can judge
+
+How something looks or feels in use, the team cannot tell. When such work is finished, it appears under *For you to try* on the page of your project, with one sentence about what to do and what to watch for. Press *OK*, or *Not right...* and write what is wrong: the lead gets it.
+
+### You need the computer yourself
+
+Builds and test suites take a lot of power. The members take turns with them, so that the computer can cope. If you want the whole computer for a while, press *I need the computer now* on the page of your project. What runs is finished, and nothing new of that kind starts until you press *Go on*, or for four hours at most.
+
+### Good requests
+
 Good requests are small and say what you want to see: "the list should remember the last filter" works better than "make the list better".
 
 ### From the Claude app too
@@ -247,7 +267,7 @@ The members change files and run commands in the folder of your project without 
 
 ### Is my code uploaded anywhere?
 
-The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If the code belongs to your company, ask there first whether you may use Claude for it.
+The program itself uploads nothing. The agents are Claude Code sessions, so what they read of your project goes to Anthropic, as with any use of Claude Code. If the code belongs to your company, ask there first whether you may use Claude for it. A video you show stays on your computer, only the pictures the lead looks at go to Anthropic. A question for another AI goes there only when you paste it there yourself.
 
 Nothing is pushed by itself. In a new project the first `.gitignore` keeps password and key files (`.env`, `*.pem` and so on) out of the saved states.
 
@@ -284,6 +304,8 @@ Wait until your plan renews, or work with a smaller team. The page of your proje
 The exe looks for one when it starts, and at most once an hour while you are using it. It tells you when there is one and replaces itself at the press of a button. On the page of a project it then offers to update the files of the team too. You do not have to stop a running team for that.
 
 **Claude Code** gets new versions too. When you start the team and there is one, the program asks whether to install it first. Close every other window of Claude Code before that: Windows does not replace a program that is running.
+
+If your project has a script or a rule of its own for something the program can do by itself now, the lead notices it at the next start, tells you, and asks which one stays. It changes nothing before you answer.
 
 ### A team member is stuck
 
